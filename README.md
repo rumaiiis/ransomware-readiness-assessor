@@ -4,6 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 [![Docker](https://img.shields.io/badge/docker-ready-blue?style=flat-square)](https://hub.docker.com/r/rumaiiis/ransomware-readiness-assessor)
+[![Docs](https://img.shields.io/badge/docs-mkdocs-blue?style=flat-square)](https://rumaiiis.github.io/ransomware-readiness-assessor)
 
 Evaluate your organization's ransomware preparedness with a structured assessment across 70 security checks mapped to NIST CSF and CIS Controls. Generates scored HTML reports with SVG charts, remediation roadmaps, and framework coverage matrices.
 
