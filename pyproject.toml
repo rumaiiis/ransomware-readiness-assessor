@@ -25,6 +25,12 @@ dependencies = [
     "pyyaml>=6.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/rumaiiis/ransomware-readiness-assessor"
+Repository = "https://github.com/rumaiiis/ransomware-readiness-assessor"
+Documentation = "https://rumaiiis.github.io/ransomware-readiness-assessor"
+Issues = "https://github.com/rumaiiis/ransomware-readiness-assessor/issues"
+
 [project.scripts]
 ransomware-readiness = "ransomware_readiness.cli:main"
 
