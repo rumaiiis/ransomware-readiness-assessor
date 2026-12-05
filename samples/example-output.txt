@@ -1,0 +1,33 @@
+$ ransomware-readiness demo -o demo_report.html
+
+[*] Ransomware Readiness Assessor v1.0.0
+[*] Demo mode -- synthetic assessment data
+[*] Organization: Demo Organization
+
+  [PASS] Backup & Recovery           64.8%  (Moderate)
+  [PASS] Network Segmentation        63.3%  (Moderate)
+  [PASS] Endpoint Protection         66.7%  (Moderate)
+  [PASS] Identity & Access           63.3%  (Moderate)
+  [WARN] Incident Response           45.8%  (Low)
+  [WARN] Recovery Procedures         50.0%  (Low)
+  [PASS] Security Awareness          77.8%  (Good)
+  [WARN] Governance & Policy         55.6%  (Moderate)
+
+  Overall Score: 61.4% (Moderate)
+  Total Checks: 70
+  Implemented: 42
+  Critical Gaps: 5
+
+Report saved to: demo_report.html
+
+$ ransomware-readiness assess --input samples/answers_example.yml --org "Acme Corp" -o acme_report.html
+
+[*] Loading answers from samples/answers_example.yml
+
+==================================================
+  Overall Score: 61.4%
+  Maturity Level: Moderate
+  Checks: 42/70 implemented
+==================================================
+
+Report saved to: acme_report.html
