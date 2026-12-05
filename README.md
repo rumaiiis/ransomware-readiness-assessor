@@ -1,7 +1,7 @@
 # Ransomware Readiness Assessor
 
 [![CI](https://github.com/rumaiiis/ransomware-readiness-assessor/actions/workflows/ci.yml/badge.svg)](https://github.com/rumaiiis/ransomware-readiness-assessor/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 Evaluate your organization's ransomware preparedness with a structured assessment across 70 security checks mapped to NIST CSF and CIS Controls. Generates scored HTML reports with SVG charts, remediation roadmaps, and framework coverage matrices.
