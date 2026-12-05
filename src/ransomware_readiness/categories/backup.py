@@ -1,6 +1,6 @@
 """Backup and recovery assessment checks."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 
 @dataclass

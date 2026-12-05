@@ -1,16 +1,15 @@
 """Tests for assessment categories."""
 
-import pytest
 
 from ransomware_readiness.categories import ALL_CATEGORIES
-from ransomware_readiness.categories.backup import BackupCategory, Check
-from ransomware_readiness.categories.network import NetworkCategory
+from ransomware_readiness.categories.awareness import AwarenessCategory
+from ransomware_readiness.categories.backup import BackupCategory
 from ransomware_readiness.categories.endpoint import EndpointCategory
+from ransomware_readiness.categories.governance import GovernanceCategory
 from ransomware_readiness.categories.identity import IdentityCategory
 from ransomware_readiness.categories.incident_response import IncidentResponseCategory
+from ransomware_readiness.categories.network import NetworkCategory
 from ransomware_readiness.categories.recovery import RecoveryCategory
-from ransomware_readiness.categories.awareness import AwarenessCategory
-from ransomware_readiness.categories.governance import GovernanceCategory
 
 
 def test_all_categories_count():

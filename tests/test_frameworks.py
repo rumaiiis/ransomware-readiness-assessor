@@ -1,16 +1,14 @@
 """Tests for framework mapping."""
 
-import pytest
 
-from ransomware_readiness.categories.backup import BackupCategory, Check
+from ransomware_readiness.categories.backup import Check
 from ransomware_readiness.frameworks import (
-    get_nist_function,
-    get_nist_category_name,
-    get_cis_control_name,
-    map_nist_coverage,
-    map_cis_coverage,
-    NIST_CSF_FUNCTIONS,
     CIS_CONTROLS,
+    NIST_CSF_FUNCTIONS,
+    get_cis_control_name,
+    get_nist_function,
+    map_cis_coverage,
+    map_nist_coverage,
 )
 from ransomware_readiness.scoring import CategoryScore
 

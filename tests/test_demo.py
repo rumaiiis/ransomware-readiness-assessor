@@ -1,7 +1,7 @@
 """Tests for demo mode."""
 
-from ransomware_readiness.demo import get_demo_checks, generate_random_scores, DEMO_SCORES
 from ransomware_readiness.categories import ALL_CATEGORIES
+from ransomware_readiness.demo import DEMO_SCORES, generate_random_scores, get_demo_checks
 
 
 def test_demo_checks_all_categories():
@@ -11,7 +11,7 @@ def test_demo_checks_all_categories():
 
 def test_demo_checks_scores_applied():
     checks = get_demo_checks()
-    for slug, check_list in checks.items():
+    for check_list in checks.values():
         for check in check_list:
             if check.id in DEMO_SCORES:
                 assert check.score == DEMO_SCORES[check.id]
@@ -39,5 +39,5 @@ def test_random_scores_different_seeds():
 
 def test_random_scores_valid_range():
     scores = generate_random_scores(seed=99)
-    for check_id, score in scores.items():
+    for score in scores.values():
         assert 0 <= score <= 3

@@ -10,7 +10,6 @@ import yaml
 from ransomware_readiness import __version__
 from ransomware_readiness.assessor import Assessor
 from ransomware_readiness.reporter import generate_report
-from ransomware_readiness.scoring import SCORE_LABELS
 
 
 def cmd_assess(args: argparse.Namespace) -> None:
@@ -43,7 +42,7 @@ def cmd_demo(args: argparse.Namespace) -> None:
     generate_report(score, output)
 
     print(f"[*] Ransomware Readiness Assessor v{__version__}")
-    print(f"[*] Demo mode -- synthetic assessment data")
+    print("[*] Demo mode -- synthetic assessment data")
     print(f"[*] Organization: {assessor.organization}")
     print()
 

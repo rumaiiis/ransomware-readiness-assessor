@@ -4,7 +4,6 @@ import os
 import tempfile
 
 import yaml
-import pytest
 
 from ransomware_readiness.assessor import Assessor
 

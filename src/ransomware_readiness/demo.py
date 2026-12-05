@@ -7,7 +7,6 @@ import random
 from ransomware_readiness.categories import ALL_CATEGORIES
 from ransomware_readiness.categories.backup import Check
 
-
 DEMO_SCORES = {
     "BKP-001": 3, "BKP-002": 2, "BKP-003": 3, "BKP-004": 1,
     "BKP-005": 3, "BKP-006": 0, "BKP-007": 2, "BKP-008": 1,

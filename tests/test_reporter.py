@@ -4,7 +4,7 @@ import os
 import tempfile
 
 from ransomware_readiness.assessor import Assessor
-from ransomware_readiness.reporter import generate_report, _gauge_svg, _radar_svg, _bar_chart_svg
+from ransomware_readiness.reporter import _bar_chart_svg, _gauge_svg, _radar_svg, generate_report
 from ransomware_readiness.scoring import CategoryScore
 
 

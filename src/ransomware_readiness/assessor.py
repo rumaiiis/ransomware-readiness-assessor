@@ -11,11 +11,10 @@ from ransomware_readiness.categories import ALL_CATEGORIES
 from ransomware_readiness.categories.backup import Check
 from ransomware_readiness.demo import get_demo_checks
 from ransomware_readiness.scoring import (
+    SCORE_LABELS,
     AssessmentScore,
-    CategoryScore,
     calculate_assessment,
     calculate_category_score,
-    SCORE_LABELS,
 )
 
 

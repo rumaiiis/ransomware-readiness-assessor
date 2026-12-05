@@ -1,15 +1,13 @@
 """Tests for scoring engine."""
 
-import pytest
 
 from ransomware_readiness.categories.backup import BackupCategory, Check
 from ransomware_readiness.scoring import (
-    CategoryScore,
-    AssessmentScore,
-    calculate_category_score,
-    calculate_assessment,
     MATURITY_LEVELS,
     SCORE_LABELS,
+    CategoryScore,
+    calculate_assessment,
+    calculate_category_score,
 )
 
 

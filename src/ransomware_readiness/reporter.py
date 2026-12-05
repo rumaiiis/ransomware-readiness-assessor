@@ -10,7 +10,7 @@ from ransomware_readiness.frameworks import (
     map_cis_coverage,
     map_nist_coverage,
 )
-from ransomware_readiness.scoring import AssessmentScore, SCORE_LABELS
+from ransomware_readiness.scoring import AssessmentScore
 
 
 def _esc(text: str) -> str:
