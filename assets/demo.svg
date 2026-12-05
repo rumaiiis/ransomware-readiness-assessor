@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410">
+  <rect width="820" height="410" rx="8" ry="8" fill="#0a0a0a" />
+  <rect width="820" height="32" rx="8" ry="8" fill="#1a1a1a" />
+  <rect y="24" width="820" height="8" fill="#1a1a1a" />
+  <circle cx="16" cy="16" r="6" fill="#ff5f56" />
+  <circle cx="36" cy="16" r="6" fill="#ffbd2e" />
+  <circle cx="56" cy="16" r="6" fill="#27c93f" />
+  <text x="410" y="20" font-family="Menlo, Monaco, Consolas, monospace" font-size="12" fill="#666666" text-anchor="middle">Terminal</text>
+  <text x="20" y="70" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">$ ransomware-readiness demo -o report.html</text>
+  <text x="20" y="90" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">[*] Ransomware Readiness Assessor v1.0</text>
+  <text x="20" y="110" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#666666">[*] Running demo assessment (70 checks, 8 categories)</text>
+  <text x="20" y="150" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ccff">Category Scores:</text>
+  <text x="20" y="170" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">  Backup &amp; Recovery      [=========-]  85%  Good</text>
+  <text x="20" y="190" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ffcc00">  Network Segmentation   [======----]  60%  Moderate</text>
+  <text x="20" y="210" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">  Endpoint Protection    [========--]  78%  Good</text>
+  <text x="20" y="230" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ffcc00">  Identity &amp; Access      [=====-----]  55%  Moderate</text>
+  <text x="20" y="250" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">  Incident Response      [=======---]  72%  Good</text>
+  <text x="20" y="270" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ff4444">  Recovery Procedures    [====------]  42%  Low</text>
+  <text x="20" y="290" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ffcc00">  Security Awareness     [======----]  65%  Moderate</text>
+  <text x="20" y="310" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">  Governance &amp; Policy    [========--]  80%  Good</text>
+  <text x="20" y="350" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cccccc">Overall Maturity: 68% -- Moderate</text>
+  <text x="20" y="370" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">NIST CSF + CIS Controls mapping: 70 checks evaluated</text>
+  <text x="20" y="390" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00ff88">Report saved: report.html</text>
+</svg>

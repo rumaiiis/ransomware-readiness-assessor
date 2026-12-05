@@ -8,6 +8,10 @@
 
 Evaluate your organization's ransomware preparedness with a structured assessment across 70 security checks mapped to NIST CSF and CIS Controls. Generates scored HTML reports with SVG charts, remediation roadmaps, and framework coverage matrices.
 
+<p align="center">
+  <img src="assets/demo.svg" alt="Demo" width="800" />
+</p>
+
 ## Why this exists
 
 Ransomware readiness is hard to measure. Most organizations know they should be prepared, but lack a systematic way to evaluate their posture across backup, network, endpoint, identity, IR, and recovery domains. This tool provides a structured questionnaire-based assessment with weighted scoring, framework mapping, and professional report output -- usable for internal audits, board reporting, or gap analysis.
